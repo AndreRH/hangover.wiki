@@ -1,3 +1,5 @@
+Note: There were some adjustments regarding other page sizes in Wine lately, please retest with Hangover 10.6 or later to see if it works now, otherwise:
+
 Hangover needs a 4k page size (as is the default on x86 and x86_64) to run.
 This page aims to list some possibilities:
 
